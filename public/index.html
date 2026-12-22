@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="description"
+      content="AI-Powered Job Portal with Resume Matching and Smart Recommendations"
+    />
+
+    <title>AI Job Portal</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind via CDN (fine for development; for production, install Tailwind locally) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* The page itself must stay scrollable, so nothing here sets
+         overflow or a fixed height on <body>. */
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+      }
+
+      /* Splash screen: shown only until React replaces the contents of #root */
+      .splash {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        background: linear-gradient(120deg, #3b82f6, #9333ea, #14b8a6);
+        background-size: 300% 300%;
+        animation: gradientShift 8s ease infinite;
+      }
+
+      @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      .logo {
+        font-size: 2.8rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      }
+
+      .spinner {
+        width: 60px;
+        height: 60px;
+        border: 6px solid rgba(255, 255, 255, 0.3);
+        border-top-color: white;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 25px auto;
+      }
+
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+
+      .tagline {
+        font-size: 1.1rem;
+        margin-top: 10px;
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+
+    <div id="root">
+      <div class="splash">
+        <div class="logo">AI Job Portal</div>
+        <div class="spinner"></div>
+        <div class="tagline">Finding your dream job made smarter 💼</div>
+      </div>
+    </div>
+  </body>
+</html>
