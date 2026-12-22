@@ -1,0 +1,24 @@
+# Node / React
+node_modules/
+build/
+.eslintcache
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local database (created automatically on first run)
+*.db
+
+# Env / secrets
+.env
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Editor
+.vscode/
+.idea/
