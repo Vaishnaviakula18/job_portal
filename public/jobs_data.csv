@@ -1,0 +1,36 @@
+id,title,company,location,duration,stipend,required_skills,career_path
+1,Python Data Intern,Tech Corp,Remote,6 Months,₹20000,"Python, SQL, Pandas, Matplotlib, Data Analysis",Junior Data Scientist
+2,MERN Stack Developer,Web Solutions,Hyderabad,3 Months,₹15000,"React, Node.js, MongoDB, Express, JavaScript",Full Stack Developer
+3,UX Designer,Design Hub,Bangalore,5 Months,₹18000,"Figma, Prototyping, User Research, Wireframing",UI/UX Specialist
+4,Product Marketing,Growth X,Mumbai,4 Months,₹12000,"SEO, Content Strategy, Analytics, Marketing Automation",Digital Marketing Manager
+5,Machine Learning Research,AI Labs,Remote,6 Months,₹25000,"TensorFlow, Python, Statistics, Deep Learning, NLP",AI Research Engineer
+6,Frontend Developer,Code Ninjas,Remote,6 Months,₹22000,"React, HTML, CSS, Redux, JavaScript",Frontend Engineer
+7,Quantitative Analyst,Finance Metrics,Pune,6 Months,₹30000,"R, Statistics, Time Series, Python, Finance",Quant Analyst
+8,DevOps Intern,CI/CD Solutions,Hyderabad,4 Months,₹28000,"AWS, Docker, Kubernetes, Terraform, Ansible",Cloud DevOps Engineer
+9,Business Analyst,Strategy First,Bangalore,5 Months,₹16000,"Excel, Data Visualization, Communication, Requirements Gathering",Associate BA
+10,Cloud Security Engineer,SecureTech,Remote,6 Months,₹35000,"AWS, Security, Networking, Python, Compliance",Cyber Security Specialist
+11,Data Analyst Intern,DataWorks,Remote,3 Months,₹18000,"SQL, Excel, Tableau, Python, Data Visualization",Data Analyst
+12,AI Research Intern,Innovate AI,Bangalore,6 Months,₹27000,"Python, TensorFlow, Keras, NLP, Deep Learning",AI Researcher
+13,Backend Developer,WebCore,Hyderabad,6 Months,₹22000,"Node.js, Express, MongoDB, SQL, REST API",Backend Engineer
+14,UI Designer,Creative Minds,Mumbai,4 Months,₹14000,"Figma, Adobe XD, Prototyping, Wireframes, User Research",UI Designer
+15,Social Media Intern,Brand Buzz,Remote,3 Months,₹10000,"Instagram, Content Creation, Canva, Analytics",Social Media Manager
+16,Cloud Engineer,Azure Labs,Remote,6 Months,₹30000,"Azure, Docker, Kubernetes, CI/CD, Terraform",Cloud Engineer
+17,Marketing Intern,Growth Hackers,Delhi,4 Months,₹12000,"SEO, Email Marketing, Content Writing, Analytics",Marketing Associate
+18,Full Stack Developer,CodeWorks,Bangalore,6 Months,₹25000,"React, Node.js, MongoDB, Express, JavaScript",Full Stack Developer
+19,Python ML Intern,DataAI,Pune,3 Months,₹20000,"Python, Pandas, NumPy, Scikit-learn, Machine Learning",ML Intern
+20,DevOps Engineer,CloudOps,Remote,6 Months,₹28000,"AWS, Docker, Kubernetes, Terraform, CI/CD",DevOps Engineer
+21,Data Engineer Intern,DataFlow,Remote,6 Months,₹23000,"SQL, Python, ETL, Big Data, Spark",Data Engineer
+22,Frontend Developer Intern,Techie Labs,Hyderabad,3 Months,₹18000,"React, HTML, CSS, JavaScript, Redux",Frontend Developer
+23,UX Research Intern,DesignPro,Bangalore,4 Months,₹15000,"Figma, User Research, Interviews, Prototyping",UX Researcher
+24,Digital Marketing Intern,Marketify,Mumbai,3 Months,₹12000,"SEO, Social Media, Content Marketing, Analytics",Marketing Intern
+25,AI Intern,NeuralNet Labs,Remote,6 Months,₹25000,"Python, TensorFlow, Keras, Deep Learning, NLP",AI Intern
+26,Full Stack Developer,WebGen,Hyderabad,6 Months,₹26000,"React, Node.js, MongoDB, Express, JavaScript",Full Stack Developer
+27,Data Science Intern,DataSense,Pune,3 Months,₹20000,"Python, Pandas, NumPy, Matplotlib, Data Analysis",Data Scientist
+28,Backend Developer Intern,CodeBase,Bangalore,4 Months,₹18000,"Node.js, Express, SQL, MongoDB, REST API",Backend Engineer
+29,UI/UX Designer Intern,Creative Minds,Mumbai,5 Months,₹17000,"Figma, Adobe XD, Prototyping, Wireframes",UI/UX Designer
+30,Marketing Intern,BrandHub,Remote,3 Months,₹11000,"Social Media, Content Writing, SEO, Analytics",Marketing Intern
+31,Python Developer Intern,NextTech,Hyderabad,3 Months,₹18000,"Python, Django, REST API, SQL, Git",Python Developer
+32,React Developer Intern,Frontend Pros,Remote,3 Months,₹16000,"React, JavaScript, Redux, Tailwind, HTML, CSS",Frontend Engineer
+33,Data Science Analyst,DataInsights,Bangalore,6 Months,₹27000,"Python, Pandas, SQL, Machine Learning, Visualization",Data Analyst
+34,Marketing Executive Intern,PromoTech,Mumbai,3 Months,₹13000,"SEO, Social Media, Google Analytics, Content Writing",Marketing Intern
+35,ML Engineer Intern,AIWorks,Remote,6 Months,₹30000,"Python, TensorFlow, PyTorch, Deep Learning, NLP",ML Engineer
