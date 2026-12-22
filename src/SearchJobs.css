@@ -1,0 +1,216 @@
+html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; /* ✅ allow scrolling */
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #f7f9fc;
+}
+
+/* ✅ Make layout flexible but not locked */
+.search-jobs-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr; 
+    min-height: 100vh; /* instead of fixed 100% height */
+    box-sizing: border-box;
+}
+
+/* ------------------------------------------- */
+/* 2. FILTERS SIDEBAR (Left Column) */
+/* ------------------------------------------- */
+
+.filters-sidebar {
+    padding: 25px;
+    background-color: #ffffff; /* Unified Card/Sidebar Background */
+    border-right: 1px solid #e0e0e0;
+    height: 100%;
+    overflow-y: auto; /* Scrollable sidebar for filters */
+    box-shadow: 1px 0 10px rgba(0, 0, 0, 0.04);
+}
+
+.filters-sidebar h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b; /* Unified Heading Color */
+    margin-bottom: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #3b82f6; /* Unified Primary Accent */
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+/* --- Filter Form Styles --- */
+.filter-group {
+    margin-bottom: 20px;
+}
+
+.filter-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569; /* Unified Body Text Color */
+    margin-bottom: 8px;
+}
+
+.filter-group input,
+.filter-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px; /* Slightly more rounded corners for modern look */
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    border-color: #3b82f6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15); /* Soft, colored focus ring */
+}
+
+/* ------------------------------------------- */
+/* 3. JOB LISTINGS (Right Column) */
+/* ------------------------------------------- */
+
+.job-listings {
+    padding: 25px 30px;
+    height: 100%; 
+    overflow-y: auto; /* THE SCROLL FIX */
+    box-sizing: border-box;
+}
+
+.job-listings h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+/* ------------------------------------------- */
+/* 4. JOB CARD STYLING (The core content) */
+/* ------------------------------------------- */
+
+.job-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; /* Consistent corner radius with Recommendations */
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    transition: all 0.2s ease-in-out;
+    display: flex; /* Use flex to align content neatly */
+    flex-direction: column;
+}
+
+.job-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.job-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.company {
+    color: #475569;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.details {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.skills {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Pushes the button down */
+}
+
+.badge {
+    display: inline-block;
+    background-color: #e0f2ff; /* Light Blue/Sky 100 */
+    color: #0c4a6e;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+
+.apply-btn {
+    align-self: flex-start; /* Aligns button to the left */
+    background-color: #10b981; /* Unified Secondary Accent (Emerald) */
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px; /* Consistent button corner radius */
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    text-decoration: none; /* If it's a link/anchor tag */
+}
+
+.apply-btn:hover {
+    background-color: #059669; 
+    box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+}
+
+/* ------------------------------------------- */
+/* 5. STATUS / NO RESULTS (Unified Look) */
+/* ------------------------------------------- */
+
+.status-message {
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.status-message.error {
+    background-color: #fee2e2; /* Light Red */
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.p-10 {
+    padding: 2.5rem;
+}
+
+.bg-gray-50 {
+    background-color: #f9fafb;
+}
+
+.rounded-lg {
+    border-radius: 0.5rem;
+}
+
+.text-gray-600 {
+    color: #4b5563;
+}
